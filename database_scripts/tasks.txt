@@ -307,4 +307,4 @@ Write my thesis
 Write proposals
 Write tedious code
 Write up a decent treatment for the MyHeartLog documentary
-Write up my weekly progam and send it to my boss
+Write up my weekly program and send it to my boss
